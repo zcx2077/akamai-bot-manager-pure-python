@@ -48,6 +48,8 @@
 
 - [Imperva reese84 纯算](https://github.com/zcx2077/reese84-pure-python)
 - [GeeTest 纯协议与识别](https://github.com/zcx2077/geetest-captcha-pure-protocol)
+- [网易易盾验证码纯协议与识别](https://github.com/zcx2077/yidun-captcha-pure-protocol)
+- [腾讯验证码纯协议与点选识别](https://github.com/zcx2077/tencent-captcha-pure-protocol)
 - [抖音七神纯算](https://github.com/zcx2077/douyin-qishen-pure-python)
 - [抖音滑块 App / Web](https://github.com/zcx2077/douyin-slider-app-web)
 - [TikTok 滑块 App / Web](https://github.com/zcx2077/tiktok-slider-app-web)
@@ -115,6 +117,8 @@
 
 - [Imperva reese84 pure Python](https://github.com/zcx2077/reese84-pure-python)
 - [GeeTest pure protocol & recognition](https://github.com/zcx2077/geetest-captcha-pure-protocol)
+- [NetEase Yidun CAPTCHA pure protocol & recognition](https://github.com/zcx2077/yidun-captcha-pure-protocol)
+- [Tencent CAPTCHA pure protocol & click recognition](https://github.com/zcx2077/tencent-captcha-pure-protocol)
 - [Douyin Qishen pure Python](https://github.com/zcx2077/douyin-qishen-pure-python)
 - [Douyin slider App / Web](https://github.com/zcx2077/douyin-slider-app-web)
 - [TikTok slider App / Web](https://github.com/zcx2077/tiktok-slider-app-web)
